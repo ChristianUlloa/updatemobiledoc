@@ -1,6 +1,6 @@
 {
-  "version": "2.0.13",
-  "url": "https://github.com/ChristianUlloa/updatemobiledoc/releases/download/2.0.13/mobiledoc.exe",
-  "mensaje": "Correcion en combobox, cambio colores"
+  "version": "2.0.14",
+  "url": "https://github.com/ChristianUlloa/updatemobiledoc/releases/download/2.0.14/mobiledoc.exe",
+  "mensaje": "Correcion edicion de inventario, copia saldo pendiente desde cuentas por cobrar"
 }
 
